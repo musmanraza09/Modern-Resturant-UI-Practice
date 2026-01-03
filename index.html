@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista | Modern Italian Restaurant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <p><i class="fas fa-clock"></i> Open Today: 11:00 AM - 11:00 PM | <i class="fas fa-phone"></i> (555) 123-4567</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-left">
+                    <button class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                        Menu
+                    </button>
+                </div>
+
+                <a href="#" class="logo">
+                    <span class="logo-icon">BV</span>
+                    <span class="logo-text">Bella<span>Vista</span></span>
+                </a>
+
+                <div class="nav-right">
+                    <a href="#" class="nav-link">Home</a>
+                    <a href="#menu" class="nav-link">Menu</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#reservation" class="nav-link">Reservations</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="#" class="btn btn-primary">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">2</span>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <h1 class="hero-title">Authentic Italian <span class="highlight">Cuisine</span></h1>
+                    <p class="hero-subtitle">Experience the taste of Italy with our handcrafted dishes made from the finest ingredients</p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">
+                            <i class="fas fa-utensils"></i> View Menu
+                        </a>
+                        <a href="#reservation" class="btn btn-secondary">
+                            <i class="fas fa-calendar-alt"></i> Book a Table
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Fresh Ingredients</h3>
+                <p>Locally sourced, organic produce</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-wine-glass-alt"></i>
+                </div>
+                <h3>Fine Wine Selection</h3>
+                <p>Curated Italian wine collection</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <h3>Award Winning</h3>
+                <p>Best Italian restaurant 2023</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3>Fast Delivery</h3>
+                <p>Within 30 minutes or free</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Crafted with passion, served with love</p>
+                <div class="menu-tabs">
+                    <button class="menu-tab active">Appetizers</button>
+                    <button class="menu-tab">Main Course</button>
+                    <button class="menu-tab">Desserts</button>
+                    <button class="menu-tab">Drinks</button>
+                </div>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bruschetta">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Tomato Bruschetta</h3>
+                            <span class="price">$12.99</span>
+                        </div>
+                        <p class="menu-item-desc">Toasted bread topped with fresh tomatoes, basil, garlic, and extra virgin olive oil</p>
+                        <div class="menu-item-footer">
+                            <span class="calories">220 cal</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1598866594230-a7c12756260f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Calamari">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Crispy Calamari</h3>
+                            <span class="price">$16.99</span>
+                        </div>
+                        <p class="menu-item-desc">Tender squid lightly battered and fried, served with lemon aioli</p>
+                        <div class="menu-item-footer">
+                            <span class="calories">310 cal</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pasta">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Truffle Mushroom Pasta</h3>
+                            <span class="price">$24.99</span>
+                        </div>
+                        <p class="menu-item-desc">Fresh pasta with wild mushrooms, black truffle, and Parmesan cream sauce</p>
+                        <div class="menu-item-footer">
+                            <span class="calories">420 cal</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1595708684082-a173bb3a06c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Risotto">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Seafood Risotto</h3>
+                            <span class="price">$28.99</span>
+                        </div>
+                        <p class="menu-item-desc">Arborio rice with shrimp, scallops, mussels in saffron broth</p>
+                        <div class="menu-item-footer">
+                            <span class="calories">380 cal</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pizza">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Margherita Pizza</h3>
+                            <span class="price">$18.99</span>
+                        </div>
+                        <p class="menu-item-desc">Wood-fired pizza with San Marzano tomatoes, fresh mozzarella, and basil</p>
+                        <div class="menu-item-footer">
+                            <span class="calories">560 cal</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tiramisu">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Classic Tiramisu</h3>
+                            <span class="price">$10.99</span>
+                        </div>
+                        <p class="menu-item-desc">Layers of coffee-soaked ladyfingers and mascarpone cream</p>
+                        <div class="menu-item-footer">
+                            <span class="calories">280 cal</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Restaurant Interior">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>Founded in 1995 by Chef Marco Rossi, Bella Vista began as a small family trattoria in the heart of Little Italy. Our passion for authentic Italian cuisine has remained unchanged for over two decades.</p>
+                    <p>We source our ingredients directly from Italy and work with local farmers to ensure the highest quality. Every dish tells a story of tradition, family, and love for good food.</p>
+                    <div class="achievements">
+                        <div class="achievement">
+                            <span class="achievement-number">25+</span>
+                            <span class="achievement-text">Years of Excellence</span>
+                        </div>
+                        <div class="achievement">
+                            <span class="achievement-number">50+</span>
+                            <span class="achievement-text">Menu Items</span>
+                        </div>
+                        <div class="achievement">
+                            <span class="achievement-number">1000+</span>
+                            <span class="achievement-text">Happy Customers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="specials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Today's Specials</h2>
+                <p class="section-subtitle">Chef's recommendations for today</p>
+            </div>
+
+            <div class="specials-grid">
+                <div class="special-card">
+                    <div class="special-badge">Chef's Pick</div>
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Osso Buco">
+                    </div>
+                    <div class="special-content">
+                        <h3>Osso Buco</h3>
+                        <p>Braised veal shanks with gremolata and risotto</p>
+                        <div class="special-price">
+                            <span class="current-price">$36.99</span>
+                            <span class="original-price">$42.99</span>
+                        </div>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+
+                <div class="special-card">
+                    <div class="special-badge">Popular</div>
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Lasagna">
+                    </div>
+                    <div class="special-content">
+                        <h3>Grandma's Lasagna</h3>
+                        <p>Layered pasta with beef ragù, béchamel, and Parmesan</p>
+                        <div class="special-price">
+                            <span class="current-price">$22.99</span>
+                        </div>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+
+                <div class="special-card">
+                    <div class="special-badge">New</div>
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gnocchi">
+                    </div>
+                    <div class="special-content">
+                        <h3>Wild Mushroom Gnocchi</h3>
+                        <p>Potato dumplings with seasonal mushrooms and sage butter</p>
+                        <div class="special-price">
+                            <span class="current-price">$24.99</span>
+                            <span class="original-price">$28.99</span>
+                        </div>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-subtitle">Real reviews from happy customers</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The best Italian food I've had outside of Italy! The pasta was perfectly al dente and the service was exceptional."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Sarah">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <span>Food Critic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Perfect for our anniversary dinner. The ambiance was romantic and the wine pairing was spot on!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Michael">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As an Italian living abroad, this restaurant feels like home. The flavors are authentic and the ingredients are top quality."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Giovanni">
+                        <div>
+                            <h4>Giovanni Rossi</h4>
+                            <span>Italian Expat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="reservation-content">
+                <div class="reservation-form">
+                    <h2>Make a Reservation</h2>
+                    <p>Book your table in advance for the best dining experience</p>
+                    
+                    <form>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="(555) 123-4567" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <select id="guests" required>
+                                    <option value="">Select</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6+ People</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Reservation Date</label>
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Reservation Time</label>
+                                <select id="time" required>
+                                    <option value="">Select Time</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Special Requests</label>
+                            <textarea id="message" placeholder="Any special requirements or occasions..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Book Table</button>
+                    </form>
+                </div>
+
+                <div class="reservation-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Italian Street, Little Italy</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Monday - Thursday: 11am - 10pm</p>
+                            <p>Friday - Sunday: 11am - 11pm</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>reservations@bellavista.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Gallery</h2>
+                <p class="section-subtitle">A glimpse of our restaurant and dishes</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Restaurant Interior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Food">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Chef">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1428515613728-6b4607e44363?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Wine">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon">BV</span>
+                        <span class="logo-text">Bella<span>Vista</span></span>
+                    </a>
+                    <p>Authentic Italian cuisine served with passion since 1995. Experience the taste of Italy in every bite.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-yelp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#reservation">Reservations</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <ul class="hours">
+                        <li><span>Monday - Thursday</span> <span>11am - 10pm</span></li>
+                        <li><span>Friday - Saturday</span> <span>11am - 11pm</span></li>
+                        <li><span>Sunday</span> <span>11am - 9pm</span></li>
+                        <li><span>Holidays</span> <span>12pm - 8pm</span></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Italian Street, Little Italy</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@bellavista.com</li>
+                        <li><i class="fas fa-truck"></i> Delivery: 11am - 10pm</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bella Vista Restaurant. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Careers</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">
+                <span class="logo-icon">BV</span>
+                <span class="logo-text">Bella<span>Vista</span></span>
+            </a>
+            <button class="close-menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mobile-menu-content">
+            <a href="#" class="mobile-nav-link">Home</a>
+            <a href="#menu" class="mobile-nav-link">Menu</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#reservation" class="mobile-nav-link">Reservations</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+            <div class="mobile-menu-buttons">
+                <a href="#" class="btn btn-primary">Order Online</a>
+                <a href="#reservation" class="btn btn-secondary">Book Table</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
